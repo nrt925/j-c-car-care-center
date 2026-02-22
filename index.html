@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J C Car Care Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2f4f4f;
+            --secondary-color: #ffffff;
+            --accent-color: #ff9900;
+            --font-family: 'Open Sans', sans-serif;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: var(--font-family);
+            line-height: 1.6;
+            color: var(--primary-color);
+            background-color: var(--secondary-color);
+        }
+        nav {
+            position: sticky;
+            top: 0;
+            background-color: var(--primary-color);
+            color: var(--secondary-color);
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+        nav a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            margin-left: 1rem;
+        }
+        .hero {
+            background-image: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://source.unsplash.com/1600x900/?car-repair');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--secondary-color);
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+        }
+        .rating {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .cta {
+            background-color: var(--accent-color);
+            color: var(--secondary-color);
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            cursor: pointer;
+            margin: 0.5rem;
+        }
+        .section {
+            padding: 4rem 2rem;
+        }
+        .section h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .about p {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        .service {
+            background-color: #f7f7f7;
+            padding: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 0.5rem;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .service h3 {
+            margin-top: 0;
+        }
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+        }
+        form input, form textarea {
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 0.5rem;
+        }
+        form button[type="submit"] {
+            background-color: var(--accent-color);
+            color: var(--secondary-color);
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .contact-info {
+            margin: 1rem;
+        }
+        .map {
+            width: 100%;
+            height: 300px;
+            border: none;
+        }
+        .whatsapp {
+            position: fixed;
+            bottom: 1rem;
+            right: 1rem;
+            background-color: #25d366;
+            color: var(--secondary-color);
+            padding: 1rem;
+            border-radius: 50%;
+            text-decoration: none;
+        }
+        footer {
+            background-color: var(--primary-color);
+            color: var(--secondary-color);
+            text-align: center;
+            padding: 1rem;
+        }
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s, transform 0.5s;
+        }
+        .fade-in.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <span>J C Car Care Center</span>
+        <div>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#booking">Booking</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+    <section class="hero">
+        <div>
+            <h1>J C Car Care Center</h1>
+            <p class="rating">4.9/5 <span>&#9733;&#9733;&#9733;&#9733;&#9733;</span> (1431 reviews)</p>
+            <button class="cta">Book Now</button>
+            <button class="cta">Learn More</button>
+        </div>
+    </section>
+    <section id="about" class="section about">
+        <h2>About Us</h2>
+        <p class="fade-in">At J C Car Care Center, we pride ourselves on providing top-notch car repair services. Our team of experts is dedicated to ensuring your vehicle is in the best hands.</p>
+    </section>
+    <section id="services" class="section services-section">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="service fade-in">
+                <h3>Engine Repair</h3>
+                <p>Our expert mechanics will diagnose and repair any engine issues.</p>
+            </div>
+            <div class="service fade-in">
+                <h3>Transmission Repair</h3>
+                <p>We'll fix any transmission problems, ensuring your car runs smoothly.</p>
+            </div>
+            <div class="service fade-in">
+                <h3>Brake Service</h3>
+                <p>Our technicians will inspect and repair your brakes to ensure your safety.</p>
+            </div>
+            <div class="service fade-in">
+                <h3>Oil Change</h3>
+                <p>Keep your engine running smoothly with our oil change services.</p>
+            </div>
+        </div>
+    </section>
+    <section id="booking" class="section booking-section">
+        <h2>Book Your Appointment</h2>
+        <form action="https://formspree.io/f/REPLACE_FORM_ID" method="POST">
+            <input type="text" name="name" placeholder="Name">
+            <input type="tel" name="phone" placeholder="Phone">
+            <input type="date" name="date">
+            <input type="time" name="time">
+            <textarea name="message" placeholder="Message"></textarea>
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+    <section id="contact" class="section contact-section">
+        <h2>Get in Touch</h2>
+        <div class="contact">
+            <div class="contact-info">
+                <p>Phone: (305) 633-1824</p>
+                <p>Address: 5560 NW 27th Ave, Miami, FL 33142</p>
+            </div>
+            <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3593.033111111111!2d-80.24114209999999!3d25.8255677!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sJ+C+Car+Care+Center!5e0!3m2!1sen!2sus!4v1623456789012!5m2!1sen!2sus" frameborder="0" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+        </div>
+    </section>
+    <a href="https://wa.me/91" class="whatsapp">&#128222;</a>
+    <footer>&copy; 2023 J C Car Care Center</footer>
+    <script>
+        const fadeInElements = document.querySelectorAll('.fade-in');
+        window.addEventListener('scroll', () => {
+            fadeInElements.forEach((element) => {
+                const rect = element.getBoundingClientRect();
+                if (rect.top < window.innerHeight && rect.bottom > 0) {
+                    element.classList.add('show');
+                }
+            });
+        });
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
